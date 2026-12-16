@@ -1,0 +1,4 @@
+project_id = "muse"
+
+[functions.send-due-notifications]
+verify_jwt = false
